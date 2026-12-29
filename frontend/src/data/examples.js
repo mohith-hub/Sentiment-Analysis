@@ -1,26 +1,26 @@
 export const EXAMPLE_REVIEWS = [
   {
-    label: 'Rave Masterpiece',
+    label: 'Amazing Movie',
     tone: 'positive',
     text: 'An unforgettable cinematic masterpiece! The cinematography is breathtaking, the performances are deeply moving, and the score elevates every single scene to pure perfection.',
   },
   {
-    label: 'Harsh Letdown',
+    label: 'Very Bad Movie',
     tone: 'negative',
     text: 'A complete waste of two hours. The plot makes zero sense, the dialogue feels painfully stiff, and the pacing drags miserably from start to finish. Easily the worst movie of the year.',
   },
   {
-    label: 'Mixed / Nuanced',
+    label: 'Just Okay / Mixed',
     tone: 'neutral',
     text: 'The visual effects and soundtrack are decent and the lead actor tries hard, though the story feels predictable and a bit uneven in the second half. Watchable, nothing special.',
   },
   {
-    label: 'Sci-Fi Praise',
+    label: 'Great Sci-Fi',
     tone: 'positive',
     text: 'Smart, thrilling, and surprisingly emotional sci-fi. The director balances mind-bending ideas with genuinely human characters—I walked out of the theater stunned.',
   },
   {
-    label: 'Boring Sequel',
+    label: 'Boring Part 2',
     tone: 'negative',
     text: 'Hollow, repetitive, and devoid of any charm the original had. Every joke falls flat and the ending feels rushed and lazy. Save your money and skip this sequel.',
   },
