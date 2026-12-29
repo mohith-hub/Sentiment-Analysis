@@ -1,8 +1,7 @@
 import { Clapperboard, Github, Linkedin } from 'lucide-react';
 
-// Update LinkedIn URL to your personal profile when ready
 const GITHUB_URL = 'https://github.com/mohith-hub';
-const LINKEDIN_URL = 'https://www.linkedin.com/';
+const LINKEDIN_URL = 'https://www.linkedin.com/in/mohith-kumar-r-469284345/';
 
 export default function Footer() {
   return (
