@@ -1,0 +1,29 @@
+{
+  "model_name": "TF-IDF + Linear SVM (Platt Calibrated)",
+  "algorithm": "LinearSVC(C=1.0) + TfidfVectorizer(stop_words='english', ngram_range=(1, 2))",
+  "source_notebook": "sentiment-analysis-on-imdb-movie-reviews.ipynb",
+  "dataset": "IMDB Movie Reviews (tf.keras.datasets.imdb, 50,000 reviews)",
+  "train_samples": 22500,
+  "val_samples": 2500,
+  "test_samples": 25000,
+  "vocabulary_size": 35000,
+  "test_accuracy": 0.8783,
+  "f1_positive": 0.8774,
+  "f1_negative": 0.8792,
+  "precision_positive": 0.884,
+  "recall_positive": 0.8709,
+  "precision_negative": 0.8728,
+  "recall_negative": 0.8857,
+  "confusion_matrix": [
+    [
+      10886,
+      1614
+    ],
+    [
+      1429,
+      11071
+    ]
+  ],
+  "training_seconds": 21.89,
+  "supports_highlights": true
+}
